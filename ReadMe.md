@@ -42,7 +42,7 @@ I like building practical web projects, trying new ideas, and learning by making
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=oussamaelassmaoui&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oussamaelassmaoui&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
-
+ 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=oussamaelassmaoui&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
