@@ -1,71 +1,41 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=650&color=7AA2F7&center=true&vCenter=true&width=800&height=100&lines=Hey%2C+I'm+Oussama+%F0%9F%91%8B;Full-stack+developer+from+Morocco;I+turn+ideas+into+working+projects;Web+apps+%7C+Tools+%7C+Creative+experiments" alt="Animated typing introduction" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=190&section=header&text=OUSSAMA%20EL%20ASSMAOUI&fontSize=36&fontColor=fffffe&fontAlignY=35&animation=twinkling&desc=FULL-STACK%20DEVELOPER%20%7C%20MOROCCO&descAlignY=58&descSize=15" alt="Animated neon profile banner" />
 
-<br/>
-
-<img src="https://img.shields.io/badge/BUILDING-ideas%20into%20software-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="Building ideas into software" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2200&pause=700&color=2CB67D&center=true&vCenter=true&width=600&height=35&lines=building+small+ideas+into+real+projects;web+%2F+tools+%2F+creative+experiments;always+learning%2C+always+shipping" alt="Animated developer tagline" />
 
 </div>
 
----
+```text
+┌─ about ─────────────────────────────────────────────┐
+│  Moroccan developer · curious builder · project maker │
+│  I learn by creating useful things and trying ideas.  │
+└──────────────────────────────────────────────────────┘
+```
 
-## ✨ The project shelf
+### ⌁ Projects in the workshop
 
-<p align="center">A few things from my GitHub workshop</p>
-
-<table>
-<tr>
-<td width="50%" align="center">
-  <a href="https://github.com/oussamaelassmaoui/TIXORA">
-    <img src="https://opengraph.githubassets.com/1/oussamaelassmaoui/TIXORA" width="430" alt="TIXORA GitHub preview" />
-  </a>
-  <br/><b>TIXORA</b><br/>JavaScript · Web project
-</td>
-<td width="50%" align="center">
-  <a href="https://github.com/oussamaelassmaoui/Job-Finder-Pro">
-    <img src="https://opengraph.githubassets.com/1/oussamaelassmaoui/Job-Finder-Pro" width="430" alt="Job-Finder-Pro GitHub preview" />
-  </a>
-  <br/><b>Job-Finder-Pro</b><br/>Python · Job search project
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-  <a href="https://github.com/oussamaelassmaoui/life-tracker">
-    <img src="https://opengraph.githubassets.com/1/oussamaelassmaoui/life-tracker" width="430" alt="life-tracker GitHub preview" />
-  </a>
-  <br/><b>life-tracker</b><br/>TypeScript · Personal project
-</td>
-<td width="50%" align="center">
-  <a href="https://github.com/oussamaelassmaoui/Sky-Experience-Adventures">
-    <img src="https://opengraph.githubassets.com/1/oussamaelassmaoui/Sky-Experience-Adventures" width="430" alt="Sky-Experience-Adventures GitHub preview" />
-  </a>
-  <br/><b>Sky-Experience-Adventures</b><br/>TypeScript · Adventure project
-</td>
-</tr>
-</table>
-
-## 📡 GitHub in motion
+| Project | Stack | Open |
+|:--|:--|:--:|
+| **TIXORA** | `JavaScript` · web | [↗](https://github.com/oussamaelassmaoui/TIXORA) |
+| **Job-Finder-Pro** | `Python` · jobs | [↗](https://github.com/oussamaelassmaoui/Job-Finder-Pro) |
+| **life-tracker** | `TypeScript` · personal | [↗](https://github.com/oussamaelassmaoui/life-tracker) |
+| **Sky-Experience-Adventures** | `TypeScript` · adventure | [↗](https://github.com/oussamaelassmaoui/Sky-Experience-Adventures) |
+| **portfolio-1** | `HTML` · portfolio | [↗](https://github.com/oussamaelassmaoui/portfolio-1) |
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=oussamaelassmaoui&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oussamaelassmaoui&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+### live signals
+
+<img height="135" src="https://github-readme-stats.vercel.app/api?username=oussamaelassmaoui&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&rank_icon=github" alt="GitHub stats" />
+<img height="135" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oussamaelassmaoui&layout=compact&theme=tokyonight&hide_border=true&hide_title=true" alt="Top languages" />
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=oussamaelassmaoui&theme=tokyo-night&hide_border=true&area=true&height=145&radius=8" alt="Contribution activity graph" />
+
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=oussamaelassmaoui&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=oussamaelassmaoui&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="GitHub activity graph" />
-</div>
-
----
-
-<div align="center">
-
-### Keep building. Keep exploring. 🚀
-
-<sub>Morocco · Code · Curiosity · Coffee</sub>
+`IDEAS → CODE → BUILD → REPEAT`  ✦  <sub>Made in Morocco</sub>
 
 </div>
